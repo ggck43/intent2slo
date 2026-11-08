@@ -27,7 +27,10 @@ abstract: >-
   intents into service-level objectives (SLOs): translation performance, intent validation,
   hallucination, energy and emissions, and robustness to operator phrasing.
 preferred-citation:
-  type: unpublished
+  type: article
+  journal: "arXiv"
+  notes: "arXiv:2611.07982 [cs.NI]"
+  url: "https://arxiv.org/abs/2611.07982"
   title: "How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?"
   authors:
     - family-names: Ahmed
@@ -37,7 +40,6 @@ preferred-citation:
     - family-names: Choudhury
       given-names: Salimur
   year: 2026
-  notes: "Manuscript. The link will be added when the preprint is posted."
 references:
   - type: data
     title: "Natural-Language Intent Translation for Intent-Driven Orchestration in the Compute Continuum Dataset"

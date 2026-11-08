@@ -38,4 +38,4 @@ The ground truth and the original intent texts come from the dataset of Islam an
 
 - Islam, K., Calheiros, R. N. *Natural-Language Intent Translation for Intent-Driven Orchestration in the Compute Continuum Dataset*, version 2, Zenodo. doi:10.5281/zenodo.20810799.
 - Islam, K., Calheiros, R. N. *Intent Engine: Natural-language Intent Translation for Intent-Driven Orchestration in the Compute Continuum*. Journal of Systems Architecture 179 (2026) 103938. doi:10.1016/j.sysarc.2026.103938.
-- This paper: to be added.
+- This paper: Ahmed, S., Abbas, H., Choudhury, S. *How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?* arXiv:2611.07982 (2026). https://arxiv.org/abs/2611.07982.

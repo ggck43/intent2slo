@@ -69,4 +69,4 @@ It also needs the accuracy and invalid-intent runs (`outputs/runs/`) for the F1 
 - PUE: Uptime Institute. *Uptime Institute Global Data Center Survey 2024*, Keynote Report 146M (2024).
 - Grid intensity: Ember. *Yearly Electricity Data* (carbon intensity, 2025 values), https://ember-energy.org/data/yearly-electricity-data/ (accessed 2026-10-26).
 - Intent Engine and dataset: see the top-level citations (Islam, K., Calheiros, R. N., doi:10.1016/j.sysarc.2026.103938 and doi:10.5281/zenodo.20810799).
-- This paper: to be added.
+- This paper: Ahmed, S., Abbas, H., Choudhury, S. *How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?* arXiv:2611.07982 (2026). https://arxiv.org/abs/2611.07982.

@@ -2,7 +2,7 @@
 
 Code, result tables and documentation for a five-dimensional evaluation of **ten lightweight open language models** (at most 10B parameters, five families) on translating a network operator's natural-language placement intent into enforceable **service-level objectives (SLOs)**, grounded in a live snapshot of the cluster.
 
-> **Paper:** Sabbir Ahmed, Hazem Abbas, Salimur Choudhury (School of Computing, Queen's University, Canada). *How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?* Manuscript. A link will be added when the preprint is posted.
+> **Paper:** Sabbir Ahmed, Hazem Abbas, Salimur Choudhury (School of Computing, Queen's University, Canada). *How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?* Preprint: [arXiv:2611.07982](https://arxiv.org/abs/2611.07982).
 >
 > **Status of reproducibility.** Every table and figure of the paper can be rebuilt from the result tables in this repository today (tier A below). The results are **fully reproducible once the camera-ready archive is released**: the model outputs, the raw energy measurements and the per-constraint labels are archived separately (see [What is not here yet](#what-is-not-here-yet)).
 
@@ -102,12 +102,14 @@ These are released with the camera-ready archive (a Zenodo record with a DOI tha
 Please cite the paper and the source dataset (see [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button uses it):
 
 ```bibtex
-@misc{ahmed2026intent2slo,
-  author = {Ahmed, Sabbir and Abbas, Hazem and Choudhury, Salimur},
-  title  = {How Far Can Lightweight {LLMs} Go in Intent-to-{SLO} Translation?},
-  year   = {2026},
-  note   = {Manuscript. Link to be added.},
-  url    = {https://github.com/ggck43/intent2slo}
+@misc{ahmed2026farlightweightllmsintenttoslo,
+      title={How Far Can Lightweight LLMs Go in Intent-to-SLO Translation?}, 
+      author={Sabbir Ahmed and Hazem Abbas and Salimur Choudhury},
+      year={2026},
+      eprint={2611.07982},
+      archivePrefix={arXiv},
+      primaryClass={cs.NI},
+      url={https://arxiv.org/abs/2611.07982}, 
 }
 ```
 
